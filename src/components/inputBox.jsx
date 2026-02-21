@@ -11,7 +11,7 @@ function InputBox({
   currencyDisable = false,
   className = "",
 }) {
-  const amountInputId = useId(); // ✅ Correct useId syntax
+  const amountInputId = useId(); //  Correct useId syntax
 
   return (
     <div className={`bg-white p-3 rounded-lg flex justify-between items-end ${className}`}>
